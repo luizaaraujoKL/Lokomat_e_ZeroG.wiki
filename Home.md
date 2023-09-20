@@ -4,5 +4,5 @@ Aqui você encontrará informações a respeito dos protocolos de exercícios de
 
 Clicando nas abas ao lado você terá informações mais detalhadas sobre os equipamentos.
 
-Faça um bom proveito!# # # 
+Faça um bom proveito!
 

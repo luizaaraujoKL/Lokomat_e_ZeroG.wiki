@@ -1,0 +1,3 @@
+O Lokomat é um equipamento desenvolvido para auxiliar na reabilitação de pacientes com disfunções motoras, como as lesões de medula espinal, e distúrbios neuromotores. Seu mecanismo de ação envolve a suspensão do paciente e a aplicação de suporte adaptável nas regiões dos quadris, pernas e pés, permitindo que o paciente execute movimentos de marcha enquanto recebe assistência controlada.
+
+Esse sistema é caracterizado por sua capacidade de personalização, em que parâmetros como intensidade do suporte e velocidade da esteira podem ser ajustados de acordo com as necessidades individuais do paciente. Durante a sessão de treinamento, o Lokomat fornece feedback visual e sensorial, o que possibilita o monitoramento contínuo e a otimização do tratamento.

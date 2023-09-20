@@ -1,0 +1,3 @@
+O ZeroG é um sistema de suspensão robótica usado na reabilitação de pacientes com dificuldades de locomoção. Ele utiliza um colete conectado a um sistema de suspensão no teto para fornecer suporte ajustável aos pacientes. Esse suporte permite que os pacientes realizem exercícios e atividades de reabilitação de forma segura e personalizada, com supervisão e monitoramento contínuo. 
+
+O objetivo é ajudar os pacientes a recuperar a mobilidade e a independência na locomoção, desta forma, propiciando uma melhor qualidade de vida.
